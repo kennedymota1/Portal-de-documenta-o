@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 216 90% 29%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 216 90% 29%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 90% 29%;
+
+    /* Primary Blue #093985 */
+    --primary: 216 90% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary Blue #007DCB */
+    --secondary: 200 100% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Highlight Yellow #F7C800 */
+    --accent: 48 100% 49%;
+    --accent-foreground: 216 90% 29%;
+
+    --muted: 216 30% 96%;
+    --muted-foreground: 216 15% 50%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 216 30% 90%;
+    --input: 216 30% 90%;
+    --ring: 216 90% 29%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens for Power BI Portal */
+    --hero-gradient-start: 216 90% 29%;
+    --hero-gradient-end: 200 100% 40%;
+    --card-shadow: 216 15% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
